@@ -17,6 +17,8 @@
 - Todo se dibuja con código (Python): gratis, sin créditos de IA de video y con pixel art nítido en cada zoom.
 - Los rótulos llevan acentos y ñ, y cada cambio se pide con una frase.
 
+<p align="center"><img src="ejemplo.jpg" alt="Demo de claude-pixel-art-animation-generator" width="270"></p>
+
 ## Para quién es
 
 - Canales faceless de curiosidades, cuerpo humano o ciencia que quieren el estilo pixel art de moda.
