@@ -1,0 +1,233 @@
+{
+ "nombre": "claude-pixel-art-animation-generator",
+ "plugin": "pixel-art-animation-generator",
+ "titulo_seo": "Crear animación pixel art con IA gratis: explicativos con Claude",
+ "titular": "Animación pixel art con una frase",
+ "descripcion_seo": "Crea animación pixel art con IA gratis: videos explicativos animados con Claude o ChatGPT para tu canal faceless, con zoom al cuerpo y en bucle.",
+ "que_hace_corto": "convierte una frase en un video explicativo de animación pixel art, con zoom y en bucle, sin pagar video con IA",
+ "keywords": [
+  "crear animacion pixel art con ia",
+  "animacion pixel art",
+  "pixel art con ia",
+  "pixel art claude code skill",
+  "pixel art animation claude",
+  "como hacer animaciones pixel art con ia",
+  "animaciones pixel art gratis",
+  "videos explicativos animados con ia",
+  "como hacer videos explicativos con claude",
+  "como hacer videos explicativos con ia gratis",
+  "shorts animados con claude",
+  "videos faceless con claude",
+  "que pasa en tu cuerpo cuando",
+  "pixel art animation generator"
+ ],
+ "que_es": [
+  "Le dices un tema («qué pasa cuando te pica un mosquito») y el skill arma un reel explicativo en pixel art de 25-30 s.",
+  "Sigue la fórmula que se viraliza: algo que todos sentimos, zoom lento con rótulos, un consejo para guardar, «día 1, día 2…» y final en bucle.",
+  "Todo se dibuja con código (Python): gratis, sin créditos de IA de video y con pixel art nítido en cada zoom.",
+  "Los rótulos llevan acentos y ñ, y cada cambio se pide con una frase."
+ ],
+ "para_quien": [
+  "Canales faceless de curiosidades, cuerpo humano o ciencia que quieren el estilo pixel art de moda.",
+  "Creadores que publican a diario y necesitan un formato repetible y barato.",
+  "Quien quiere probar el nicho de explicativos sin pagar animadores ni IA de video."
+ ],
+ "chatgpt_instrucciones": "chatgpt/SKILL.md",
+ "chatgpt_despues": {
+  "texto": "ChatGPT te entrega el plan.json. Para el video, descarga este repo (install.sh instala Python, Pillow y FFmpeg si faltan), guarda el plan en la carpeta claude/scripts y ejecuta:",
+  "codigo": "cd /claude/scripts\npython3 pixel.py plan.json salida --cuadro 8   # cuadro de prueba\npython3 pixel.py plan.json salida              # video: salida/video.mp4"
+ },
+ "ejemplos": [
+  {
+   "titulo": "Tu primera animación pixel art",
+   "prompt": "Usa el skill : hazme un reel en pixel art de qué pasa en tu piel cuando te pica un mosquito, con zoom, rótulos, un consejo para guardar y final en bucle."
+  },
+  {
+   "titulo": "Qué pasa en tu cuerpo cuando…",
+   "prompt": "Usa el skill : reel de 25 s en pixel art de qué pasa en tu cuerpo cuando estornudas. Empieza con «¿sabías que sale a 160 km/h?» y termina en bucle."
+  },
+  {
+   "titulo": "Ciencia cotidiana",
+   "prompt": "Usa el skill : explicativo en pixel art de por qué la cebolla te hace llorar, con zoom a la célula y un consejo al final."
+  },
+  {
+   "titulo": "Corregir con una frase",
+   "prompt": "Haz los rótulos más grandes, cambia la piel a un tono más oscuro y agrega un «DÍA 7» al final."
+  }
+ ],
+ "como_hacer_reels": [
+  {
+   "titulo": "Elige un tema que todos hayan sentido",
+   "texto": "Picaduras, estornudos, hipo, calambres: algo cotidiano engancha más que un dato raro. Revisa qué nichos de curiosidades crecen en nichos-virales.ingenieria.dev."
+  },
+  {
+   "titulo": "Reto en el primer segundo",
+   "texto": "El título arriba plantea un reto («¿sabes qué NO hacer?») mientras la escena ya se mueve."
+  },
+  {
+   "titulo": "Zoom lento con rótulos diminutos",
+   "texto": "Entra a la piel o al órgano poco a poco; cada rótulo nombra una sola parte."
+  },
+  {
+   "titulo": "Un consejo que la gente guarde",
+   "texto": "A la mitad, una frase grande y útil: es lo que dispara los guardados y los compartidos."
+  },
+  {
+   "titulo": "Avance rápido «día 1, día 2…»",
+   "texto": "Resolver el proceso en segundos da sensación de cierre y sube la retención final."
+  },
+  {
+   "titulo": "Termina en el mismo plano del inicio",
+   "texto": "El último cuadro empata con el primero: el reel se repite solo y la retención pasa de 100 %."
+  },
+  {
+   "titulo": "Paleta corta y rojo solo para el daño",
+   "texto": "8-12 colores; el rojo señala lo que duele, así el ojo sabe dónde mirar."
+  },
+  {
+   "titulo": "Serie diaria",
+   "texto": "Mismo formato, tema nuevo cada día («qué pasa en tu cuerpo cuando…»): la gente vuelve por la serie."
+  }
+ ],
+ "titulo_como": "Cómo hacer videos explicativos con Claude en pixel art",
+ "titulo_canales": "Canales de videos explicativos animados",
+ "titulo_nichos": "Nichos faceless para animación pixel art",
+ "titulo_videos": "El formato en canales reales",
+ "canales_intro": "El formato «qué pasa cuando…» con zoom ya mueve miles de millones de vistas, y el pixel art es la versión que está creciendo ahora en canales nuevos.",
+ "canales_referencia": [
+  {
+   "nombre": "Zack D. Films",
+   "youtube": "https://www.youtube.com/@zackdfilms",
+   "ficha": "https://nichos-virales.ingenieria.dev/canales/zackdfilms",
+   "nicho": "explicativos animados en Shorts",
+   "suscriptores": "30 M",
+   "idioma": "inglés",
+   "por_que": "La fórmula de curiosidad + explicación animada a escala: 85 mil millones de vistas en total."
+  },
+  {
+   "nombre": "Fyp0_0",
+   "youtube": "https://www.youtube.com/@could0_0you",
+   "ficha": "https://nichos-virales.ingenieria.dev/",
+   "nicho": "pixel art «qué pasa cuando…»",
+   "suscriptores": "1.8 K",
+   "idioma": "inglés",
+   "por_que": "El mismo formato en pixel art: picaduras y reacciones del cuerpo, una por video."
+  },
+  {
+   "nombre": "Biologable",
+   "youtube": "https://www.youtube.com/@biologable",
+   "ficha": "https://nichos-virales.ingenieria.dev/",
+   "nicho": "biología en pixel art",
+   "suscriptores": "nuevo",
+   "idioma": "inglés",
+   "por_que": "Canal nuevo del estilo: muestra que el nicho todavía tiene espacio."
+  }
+ ],
+ "videos_referencia": [
+  {
+   "id": "hXOcVdngiDQ",
+   "titulo": "How This Machine Made Tiny Portraits",
+   "canal": "Zack D. Films (30 M suscriptores)",
+   "vistas": "6.1 M"
+  },
+  {
+   "id": "LpefK4zfgAk",
+   "titulo": "What happens when a bee stings you?",
+   "canal": "Fyp0_0 (pixel art)",
+   "vistas": "1.8 K"
+  }
+ ],
+ "nichos": [
+  {
+   "nicho": "Cuerpo humano",
+   "idea": "Qué pasa en tu cuerpo cuando… (hipo, estornudo, calambre, picadura)."
+  },
+  {
+   "nicho": "Animales",
+   "idea": "Cómo funciona el aguijón de una abeja, por dentro."
+  },
+  {
+   "nicho": "Ciencia cotidiana",
+   "idea": "Por qué la cebolla te hace llorar, célula por célula."
+  },
+  {
+   "nicho": "Salud y primeros auxilios",
+   "idea": "Qué NO hacer ante una quemadura y por qué."
+  },
+  {
+   "nicho": "Objetos por dentro",
+   "idea": "Qué pasa dentro de un microondas en 30 segundos."
+  },
+  {
+   "nicho": "Datos de miedo",
+   "idea": "Qué le pasa a tu cuerpo en el espacio sin traje."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cómo hacer animaciones pixel art con IA gratis?",
+   "a": "Instala este skill con el prompt de arriba y pídele a Claude el tema en una frase. Claude escribe el guion, arma el plan, te muestra cuadros de prueba y renderiza el MP4 gratis en tu computadora."
+  },
+  {
+   "q": "¿Cómo hacer videos explicativos con Claude?",
+   "a": "Usa la fórmula del skill: algo que todos sintieron, zoom con rótulos, un consejo para guardar, avance «día 1, día 2…» y final en bucle. Claude lo arma todo desde una frase."
+  },
+  {
+   "q": "¿Funciona con ChatGPT?",
+   "a": "Sí. Pega el prompt de «Instalar en ChatGPT»: ChatGPT escribe el guion y el plan, y tú lo renderizas gratis con el motor de este repositorio."
+  },
+  {
+   "q": "¿Es gratis?",
+   "a": "Sí. El skill, Python, Pillow y FFmpeg son gratuitos; no gasta créditos de IA de video."
+  },
+  {
+   "q": "¿Necesito saber dibujar pixel art?",
+   "a": "No. Las formas, los rótulos y el zoom se dibujan con código a partir del plan; tú solo describes el tema."
+  },
+  {
+   "q": "¿Los rótulos aceptan acentos y ñ?",
+   "a": "Sí: el motor dibuja á, é, í, ó, ú, ñ, ¿ y ¡ píxel por píxel."
+  },
+  {
+   "q": "¿Funciona en Windows, Mac y Linux?",
+   "a": "Sí. El instalador detecta e instala Python, Pillow y FFmpeg con winget, Homebrew o apt."
+  },
+  {
+   "q": "¿Tengo que marcarlo como contenido alterado con IA en YouTube?",
+   "a": "La etiqueta se pide cuando el contenido parece real y podría confundir; un explicativo en pixel art normalmente no la necesita. Revisa la política de YouTube para tu caso."
+  }
+ ],
+ "archivos": [
+  {
+   "ruta": "claude/",
+   "para": "Skill para Claude Code: SKILL.md, motor scripts/pixel.py y ejemplos/plan-mosquito.json"
+  },
+  {
+   "ruta": "chatgpt/ + -chatgpt.zip",
+   "para": "El mismo skill para ChatGPT (misma plantilla)"
+  },
+  {
+   "ruta": "install.sh + requisitos.txt",
+   "para": "Instalador: instala Python, Pillow y FFmpeg si faltan y copia el skill"
+  },
+  {
+   "ruta": "COMO-USAR.html",
+   "para": "Guía paso a paso que se instala con el skill"
+  },
+  {
+   "ruta": "docs/",
+   "para": "Página del skill (GitHub Pages)"
+  },
+  {
+   "ruta": "contenido.json + publicacion/",
+   "para": "Fuente única de README, página, guía e imágenes"
+  }
+ ],
+ "imagenes": {
+  "medio": "crisp 16-bit pixel art, limited 10-color palette, chunky pixels, retro game look",
+  "portada": "Wide hero image: a giant pixel-art cross-section of human skin under a magnifying zoom frame, a pixel mosquito with its proboscis entering the skin, tiny glowing cyan histamine particles and a red swelling bump, neon pink and cyan UI frame accents, centered composition with empty space at both sides.",
+  "ejemplo": "Vertical 9:16 frame of a pixel-art explainer reel, flat 2D side view drawn in chunky square pixels like a 16-bit game: a horizontal pixel forearm across the middle with a small red bump, a cute pixel mosquito flying away above it, a round pixel zoom bubble showing three skin layers with tiny cyan dots, friendly not scary, everything clearly pixelated, centered, empty dark space at top and bottom."
+ },
+ "creditos": "Inspirado en el estilo [«Explicativo pixel art vertical con zoom al cuerpo»](https://x.com/ghosstty_/status/2128965122865459250).",
+ "creditos_texto": "Inspirado en el estilo «Explicativo pixel art vertical con zoom al cuerpo» (@ghosstty_)."
+}

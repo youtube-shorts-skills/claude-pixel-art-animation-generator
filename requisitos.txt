@@ -1,0 +1,4 @@
+# comando|brew|apt|snap|winget   (pip:<paquete>|<módulo> = paquete de Python)
+python3|python|python3|-|Python.Python.3.12
+pip:pillow|PIL
+ffmpeg|ffmpeg|ffmpeg|-|Gyan.FFmpeg

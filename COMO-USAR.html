@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo usar claude-pixel-art-animation-generator — paso a paso</title>
+<style>
+:root { --bg:#f7f6fb; --card:#fff; --tx:#1d1b26; --tx2:#55516a; --line:#e4e1ee; --acc:#d6204a; --code:#14121c; }
+* { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--tx); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:760px; margin:0 auto; padding:40px 20px 64px; } h1 { font-size:1.9rem; line-height:1.2; margin:0; } header p { color:var(--tx2); }
+h2 { font-size:1.15rem; margin:0 0 .5rem; display:flex; gap:.6rem; align-items:center; }
+.n { flex:0 0 2rem; height:2rem; border-radius:50%; background:var(--acc); color:#fff; display:grid; place-items:center; font-weight:700; }
+ol { list-style:none; padding:0; margin:28px 0 0; display:grid; gap:16px; }
+.paso { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; } .paso p { margin:.35rem 0; color:var(--tx2); }
+.bloque { position:relative; margin-top:.75rem; }
+pre { margin:0; background:var(--code); color:#f1eff8; border-radius:10px; padding:14px 16px; padding-right:96px; white-space:pre-wrap; word-break:break-word; font:13.5px/1.55 ui-monospace,Menlo,monospace; max-height:380px; overflow:auto; }
+button.copiar { position:absolute; top:8px; right:8px; min-height:44px; min-width:80px; border:0; border-radius:8px; background:#fff; color:var(--tx); font:600 14px system-ui,sans-serif; cursor:pointer; }
+button.copiar:focus-visible, a:focus-visible { outline:3px solid var(--acc); outline-offset:2px; }
+.nota { font-size:.9rem; }
+.cta { margin-top:32px; text-align:center; background:linear-gradient(135deg,#d6204a,#c2570c); color:#fff; border-radius:16px; padding:28px 20px; }
+.cta h2 { justify-content:center; color:#fff; font-size:1.35rem; } .cta a { display:inline-block; margin-top:.5rem; background:#fff; color:#8f1531; font-weight:700; text-decoration:none; padding:12px 22px; border-radius:999px; }
+footer { margin-top:24px; text-align:center; color:var(--tx2); font-size:.85rem; }
+</style></head><body><main>
+<header><h1>Animación pixel art con una frase</h1><p>Guía rápida de <strong>claude-pixel-art-animation-generator</strong>. Página completa: <a href="https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/">https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/</a></p></header>
+<ol><li class="paso"><h2><span class="n" aria-hidden="true">1</span>Instalar en Claude Code</h2><p>Copia este prompt y pégalo en Claude Code: él instala todo lo que falte y te explica qué hace.</p><div class="bloque"><pre id="c1">Instala y configura por mí el skill gratuito «claude-pixel-art-animation-generator» desde https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator
+
+1. Clona el repositorio en una carpeta temporal y ejecuta su install.sh: instala lo que falte y copia el skill a ~/.claude/skills/claude-pixel-art-animation-generator.
+2. Si algo falla, arréglalo tú y vuelve a intentarlo. No me pidas que escriba comandos.
+3. Lee ~/.claude/skills/claude-pixel-art-animation-generator/SKILL.md y úsalo en esta misma sesión.
+4. Explícame en 3 líneas simples qué hace (convierte una frase en un video explicativo de animación pixel art, con zoom y en bucle, sin pagar video con IA) y pregúntame qué quiero crear primero.</pre><button class="copiar" data-copiar="c1" aria-label="Copiar prompt para instalar en Claude Code">Copiar</button></div></li><li class="paso"><h2><span class="n" aria-hidden="true">2</span>Instalar en ChatGPT</h2><p>Copia este prompt y pégalo en un chat nuevo de ChatGPT.</p><div class="bloque"><pre id="c2">Vas a funcionar como el skill gratuito «claude-pixel-art-animation-generator» (https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator).
+
+1. Abre y lee sus instrucciones: https://raw.githubusercontent.com/youtube-shorts-skills/claude-pixel-art-animation-generator/main/chatgpt/SKILL.md
+2. Síguelas al pie de la letra durante toda esta conversación.
+3. Explícame en 3 líneas simples qué haces (convierte una frase en un video explicativo de animación pixel art, con zoom y en bucle, sin pagar video con IA) y pregúntame qué quiero crear primero.
+Si no puedes abrir el enlace, dímelo para pegarte las instrucciones.</pre><button class="copiar" data-copiar="c2" aria-label="Copiar prompt para usar en ChatGPT">Copiar</button></div><p class="nota">¿Prefieres Skills? Descarga <code>claude-pixel-art-animation-generator-chatgpt.zip</code> del repositorio y súbelo en ChatGPT → Skills.</p></li><li class="paso"><h2><span class="n" aria-hidden="true">3</span>Ejemplo: Tu primera animación pixel art</h2><div class="bloque"><pre id="c3">Usa el skill : hazme un reel en pixel art de qué pasa en tu piel cuando te pica un mosquito, con zoom, rótulos, un consejo para guardar y final en bucle.</pre><button class="copiar" data-copiar="c3" aria-label="Copiar Tu primera animación pixel art">Copiar</button></div></li><li class="paso"><h2><span class="n" aria-hidden="true">4</span>Ejemplo: Qué pasa en tu cuerpo cuando…</h2><div class="bloque"><pre id="c4">Usa el skill : reel de 25 s en pixel art de qué pasa en tu cuerpo cuando estornudas. Empieza con «¿sabías que sale a 160 km/h?» y termina en bucle.</pre><button class="copiar" data-copiar="c4" aria-label="Copiar Qué pasa en tu cuerpo cuando…">Copiar</button></div></li><li class="paso"><h2><span class="n" aria-hidden="true">5</span>Ejemplo: Ciencia cotidiana</h2><div class="bloque"><pre id="c5">Usa el skill : explicativo en pixel art de por qué la cebolla te hace llorar, con zoom a la célula y un consejo al final.</pre><button class="copiar" data-copiar="c5" aria-label="Copiar Ciencia cotidiana">Copiar</button></div></li><li class="paso"><h2><span class="n" aria-hidden="true">6</span>Ejemplo: Corregir con una frase</h2><div class="bloque"><pre id="c6">Haz los rótulos más grandes, cambia la piel a un tono más oscuro y agrega un «DÍA 7» al final.</pre><button class="copiar" data-copiar="c6" aria-label="Copiar Corregir con una frase">Copiar</button></div></li><li class="paso"><h2><span class="n" aria-hidden="true">7</span>Ejemplo: usar lo que te da ChatGPT</h2><p>ChatGPT te entrega el plan.json. Para el video, descarga este repo (install.sh instala Python, Pillow y FFmpeg si faltan), guarda el plan en la carpeta claude/scripts y ejecuta:</p><div class="bloque"><pre id="c7">cd /claude/scripts
+python3 pixel.py plan.json salida --cuadro 8   # cuadro de prueba
+python3 pixel.py plan.json salida              # video: salida/video.mp4</pre><button class="copiar" data-copiar="c7" aria-label="Copiar comandos">Copiar</button></div></li></ol>
+<section class="cta" aria-labelledby="cta-t"><h2 id="cta-t">Inicia con tu primer nicho</h2>
+<p>Directorio gratuito de 1000 canales de Shorts con su nicho, vistas y formato.</p><a href="https://nichos-virales.ingenieria.dev/?utm_source=github&utm_medium=guia&utm_campaign=claude-pixel-art-animation-generator">Visita nichos-virales.ingenieria.dev →</a><p style="margin-top:14px">Cada semana subimos skills nuevos y más nichos virales: sigue la organización en GitHub y a @youtubeforpro en X.</p></section>
+<footer>Gracias por descargar el skill · Hecho por Ingenieria.dev · Licencia MIT</footer>
+</main><script>
+document.querySelectorAll('button.copiar').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.dataset.copiar).innerText;
+    var ok = function () { var o = b.textContent; b.textContent = 'Copiado ✓'; setTimeout(function () { b.textContent = o; }, 1600); };
+    function fb() { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); ok(); }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(t).then(ok, fb); } else { fb(); }
+  });
+});
+</script></body></html>

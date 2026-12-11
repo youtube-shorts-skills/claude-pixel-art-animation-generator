@@ -1,0 +1,34 @@
+# Crear animación pixel art con IA gratis: explicativos con Claude
+
+> Crea animación pixel art con IA gratis: videos explicativos animados con Claude o ChatGPT para tu canal faceless, con zoom al cuerpo y en bucle.
+
+- Repositorio: https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator
+- Instalar en Claude Code: pega este prompt
+
+Instala y configura por mí el skill gratuito «claude-pixel-art-animation-generator» desde https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator
+
+1. Clona el repositorio en una carpeta temporal y ejecuta su install.sh: instala lo que falte y copia el skill a ~/.claude/skills/claude-pixel-art-animation-generator.
+2. Si algo falla, arréglalo tú y vuelve a intentarlo. No me pidas que escriba comandos.
+3. Lee ~/.claude/skills/claude-pixel-art-animation-generator/SKILL.md y úsalo en esta misma sesión.
+4. Explícame en 3 líneas simples qué hace (convierte una frase en un video explicativo de animación pixel art, con zoom y en bucle, sin pagar video con IA) y pregúntame qué quiero crear primero.
+
+- Instalar en ChatGPT: pega este prompt
+
+Vas a funcionar como el skill gratuito «claude-pixel-art-animation-generator» (https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator).
+
+1. Abre y lee sus instrucciones: https://raw.githubusercontent.com/youtube-shorts-skills/claude-pixel-art-animation-generator/main/chatgpt/SKILL.md
+2. Síguelas al pie de la letra durante toda esta conversación.
+3. Explícame en 3 líneas simples qué haces (convierte una frase en un video explicativo de animación pixel art, con zoom y en bucle, sin pagar video con IA) y pregúntame qué quiero crear primero.
+Si no puedes abrir el enlace, dímelo para pegarte las instrucciones.
+
+## Preguntas frecuentes
+- ¿Cómo hacer animaciones pixel art con IA gratis? Instala este skill con el prompt de arriba y pídele a Claude el tema en una frase. Claude escribe el guion, arma el plan, te muestra cuadros de prueba y renderiza el MP4 gratis en tu computadora.
+- ¿Cómo hacer videos explicativos con Claude? Usa la fórmula del skill: algo que todos sintieron, zoom con rótulos, un consejo para guardar, avance «día 1, día 2…» y final en bucle. Claude lo arma todo desde una frase.
+- ¿Funciona con ChatGPT? Sí. Pega el prompt de «Instalar en ChatGPT»: ChatGPT escribe el guion y el plan, y tú lo renderizas gratis con el motor de este repositorio.
+- ¿Es gratis? Sí. El skill, Python, Pillow y FFmpeg son gratuitos; no gasta créditos de IA de video.
+- ¿Necesito saber dibujar pixel art? No. Las formas, los rótulos y el zoom se dibujan con código a partir del plan; tú solo describes el tema.
+- ¿Los rótulos aceptan acentos y ñ? Sí: el motor dibuja á, é, í, ó, ú, ñ, ¿ y ¡ píxel por píxel.
+- ¿Funciona en Windows, Mac y Linux? Sí. El instalador detecta e instala Python, Pillow y FFmpeg con winget, Homebrew o apt.
+- ¿Tengo que marcarlo como contenido alterado con IA en YouTube? La etiqueta se pide cuando el contenido parece real y podría confundir; un explicativo en pixel art normalmente no la necesita. Revisa la política de YouTube para tu caso.
+
+Más skills: https://youtube-shorts-skills.github.io/ · Nichos virales: https://nichos-virales.ingenieria.dev/

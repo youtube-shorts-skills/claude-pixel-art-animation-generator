@@ -1,0 +1,24 @@
+{
+  "name": "pixel-art-animation-generator",
+  "description": "Crea animación pixel art con IA gratis: videos explicativos animados con Claude o ChatGPT para tu canal faceless, con zoom al cuerpo y en bucle.",
+  "author": {
+    "name": "YouTube Shorts Skills",
+    "email": "shorts@virales.hostingfor.space",
+    "url": "https://github.com/youtube-shorts-skills"
+  },
+  "homepage": "https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/",
+  "repository": "https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator",
+  "license": "MIT",
+  "keywords": [
+    "crear animacion pixel art con ia",
+    "animacion pixel art",
+    "pixel art con ia",
+    "pixel art claude code skill",
+    "pixel art animation claude",
+    "como hacer animaciones pixel art con ia",
+    "animaciones pixel art gratis",
+    "videos explicativos animados con ia",
+    "como hacer videos explicativos con claude",
+    "como hacer videos explicativos con ia gratis"
+  ]
+}
